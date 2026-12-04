@@ -20,7 +20,7 @@
     color: variables.$header-link-color;
 
     &:hover {
-      color: #e97aae; // the header's Blog pink; yellow is taken by the CNL heading
+      color: variables.$cnl-pink; // the header's Blog pink; yellow is taken by the CNL heading
     }
   }
 
@@ -37,11 +37,11 @@
 
     // header palette: CNL in About's yellow, CDE in Projects' blue
     &.footer-cnl {
-      color: #f8ed59;
+      color: variables.$cnl-yellow;
     }
 
     &.footer-cde {
-      color: #5d8ac7;
+      color: variables.$cnl-blue;
     }
   }
 
