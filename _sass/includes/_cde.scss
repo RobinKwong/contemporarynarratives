@@ -96,7 +96,7 @@
 
   li a[aria-current="page"],
   li a:not(.cde-join):hover {
-    border-bottom: 3px solid variables.$selection-color;
+    border-bottom: 3px solid variables.$text-color; // yellow on the pale page was 1.1:1, short of the 3:1 an indicator needs
   }
 
   .cde-join {

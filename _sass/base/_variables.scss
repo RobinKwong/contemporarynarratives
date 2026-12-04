@@ -29,6 +29,11 @@ $break: 768px;
 $sm-break: 576px;
 $x-sm-break: 300px;
 
+// Logo colours, sampled from assets/img/CNLlogo.png. Use them on black, or as fills behind black text: on the light page they fail contrast.
+$cnl-yellow: #f8ed59;
+$cnl-pink: #e97aae;
+$cnl-blue: #5d8ac7;
+
 // Brand colours
 $theme-color: #337ab7;
 $brand-color: #fff;
@@ -39,8 +44,8 @@ $border-color: rgba(0, 0, 0, 0.1); // rgba recommended if using feature images
 $text-color: #262626;
 $meta: #595959; //lowest gray for accessible color
 $link-color: #2a6496; // darkened from $theme-color (#337ab7) for WCAG AA contrast (4.5:1+) on light bg
-$selection-color: #F8ED59; // visible when highlighting text
-$blockquote-color: #EEF7FA; // $background-color;
+$selection-color: $cnl-yellow; // visible when highlighting text
+$blockquote-color: #fff; // a white box on the page, like the CDE jump list; the left rule is derived from it
 
 // Header
 $header-height: 96px;      // desktop header, exact; body is offset by the same amount because the header is position: fixed
