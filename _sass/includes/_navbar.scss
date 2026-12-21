@@ -63,6 +63,7 @@
 
   .avatar {
     height: 7em;
+    width: auto; // the img's width attribute (there to reserve space while it loads) would otherwise set its width
     float: left;
     margin-top: -45px;
     margin-left: -30px;

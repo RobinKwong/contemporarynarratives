@@ -4,7 +4,7 @@ title: The Contemporary Narratives Lab Playbook
 tags: [Project]
 author: robin
 excerpt_separator: <!--more-->
-excerpt: "The Contemporary Narratives Lab Playbook is a practical guide for journalists, artists and community organisations who want to make live, performed journalism with the communities their stories are about. We're launching it at the International Live Journalism Festival in Berlin, 18–20 November 2026."
+excerpt: "The Contemporary Narratives Lab Playbook is a practical guide for journalists, artists and community organisations who want to make live, performed journalism with the communities their stories are about. We’re launching it at the International Live Journalism Festival in Berlin, 18–20 November 2026."
 ---
 
 The Contemporary Narratives Lab Playbook is out. It is a practical guide for journalists, artists and community organisations who want to make live, performed journalism with the communities their stories are about. We're launching it at the [International Live Journalism Festival](https://www.headliner.eu/ljf26) in Berlin, 18–20 November 2026.
