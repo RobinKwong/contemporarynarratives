@@ -61,5 +61,5 @@ The most gratifying part was seeing audience members continue to stay in the spa
 One crucial step for us is to not limit the storytelling to the stage. Through developing Toronto Rewind, we realized that everything can tell a story - whether it’s the front door or the mirror in the bathroom, there’s always a way to use your space to tell a story in a new way.
 
 ![Adam Chen and Aurora Zboch sitting on a bench beneath two taped-up Toronto Rewind posters in Kensington Market](/assets/img/rewind/rewind2.JPG)
-<p class="caption">Talk Media team members Adam Chen and Aurora Zboch sit down in Toronto's Kensington Market (which is featured in a story by Zboch in Toronto Rewind), where they put up posters about the event at local businesses and cafes. Photo credit: Marie Lola Minimo 
+<p class="caption">Talk Media team members Adam Chen and Aurora Zboch sit down in Toronto’s Kensington Market (which is featured in a story by Zboch in Toronto Rewind), where they put up posters about the event at local businesses and cafes. Photo credit: Marie Lola Minimo 
 </p>

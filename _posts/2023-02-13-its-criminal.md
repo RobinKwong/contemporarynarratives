@@ -1,6 +1,6 @@
 ---
 layout: post
-title: New Project&#58; It&#39;s Criminal
+title: New Project&#58; It’s Criminal
 tags: [Project]
 author: rachel
 excerpt_separator: <!--more-->
